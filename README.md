@@ -138,6 +138,13 @@ Setiap `git push` ke branch `main` → Pages otomatis memperbarui (link tetap sa
 
 ---
 
+## 5b. Pengiriman email: FormSubmit.co (dipakai)
+
+Versi yang dipakai sekarang mengirim lewat **FormSubmit.co** (gratis) agar lampiran
+**PDF + DOC** ikut terkirim. Butuh aktivasi sekali (tautan di email ke partnership@satupersen.net).
+
+---
+
 ## 6. Setup yang SUDAH aktif (per catatan ini)
 
 | Bagian | Detail |
